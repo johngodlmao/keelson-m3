@@ -1,6 +1,6 @@
 # Keelson: Infor M3 MCP server
 
-Keelson is a hosted, read-only [MCP](https://modelcontextprotocol.io) server for **Infor M3 CloudSuite**. Connect Claude, or any AI tool that accepts a custom MCP server, and ask in plain English about M3, ION and MEC. Each person signs in with their own Infor account, so M3's security decides what they see.
+Keelson is a hosted, read-only [MCP](https://modelcontextprotocol.io) server for **Infor M3 CloudSuite**. Connect Claude, ChatGPT, or any AI tool that accepts a custom MCP server, and ask in plain English about M3, ION and MEC. Each person signs in with their own Infor account, so M3's security decides what they see.
 
 **Website:** https://keelsonm3.com · **Pricing:** US$49 per person per month, 7-day free trial · **MCP Registry:** `au.com.groundworkit/keelson`
 
@@ -29,7 +29,7 @@ Every tool is read-only. Keelson never writes to M3 or ION and stores no M3 data
 
 - Infor M3 CloudSuite (tested on multi-tenant) with the ION API Gateway.
 - An Infor administrator to register Keelson once as an authorized app (Web Application) in ION API.
-- An AI tool that accepts a remote MCP server with OAuth sign-in. Tested with Claude; other clients follow the same standard.
+- An AI tool that accepts a remote MCP server with OAuth sign-in. Tested with Claude and ChatGPT; other clients follow the same standard.
 - No Infor Velocity Suite needed.
 
 ## Connect
@@ -44,7 +44,7 @@ https://keelson.groundworkit.com.au/w/<your-workspace>/mcp
 
 4. Sign in once with your own Infor account.
 
-Claude step by step: [How to connect Claude to Infor M3](https://keelsonm3.com/connect-claude-to-infor-m3.html).
+Step by step: [Claude](https://keelsonm3.com/connect-claude-to-infor-m3.html) · [ChatGPT](https://keelsonm3.com/connect-chatgpt-to-infor-m3.html).
 
 ## Security
 
@@ -57,4 +57,4 @@ OAuth 2.1 sign-in as each user, read-only tools, encrypted sign-in tokens, an au
 - [Triage Infor ION errors with AI](https://keelsonm3.com/ion-errors-with-ai.html)
 - Support: info@groundworkit.com.au
 
-Keelson is independent and not affiliated with or endorsed by Infor. Infor and M3 are trademarks of Infor. Claude is a trademark of Anthropic.
+Keelson is independent and not affiliated with or endorsed by Infor. Infor and M3 are trademarks of Infor. Claude is a trademark of Anthropic. ChatGPT is a trademark of OpenAI.

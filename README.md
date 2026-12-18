@@ -1,5 +1,7 @@
 # Keelson: Infor M3 MCP server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-johngodlmao-keelson-m3-2fb3616c/badge.svg)](https://www.tensorblock.co/mcp/servers/github-johngodlmao-keelson-m3-2fb3616c)
+
 Keelson is a hosted, read-only [MCP](https://modelcontextprotocol.io) server for **Infor M3 CloudSuite**. Connect Claude, ChatGPT, or any AI tool that accepts a custom MCP server, and ask in plain English about M3, ION and MEC. Each person signs in with their own Infor account, so M3's security decides what they see.
 
 **Website:** https://keelsonm3.com · **Pricing:** US$49 per person per month, 7-day free trial · **MCP Registry:** `au.com.groundworkit/keelson`
